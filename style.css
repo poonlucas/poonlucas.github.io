@@ -1,0 +1,92 @@
+body {
+	/*display: grid;
+	grid-template-columns: 1fr 2fr;*/
+	font-family: "Roboto", sans-serif;
+	/*padding: 3rem;*/
+	padding-left: 20%;
+	padding-right: 20%;
+	font-size: 1.2rem;
+	font-weight: 200;
+}
+main, aside {
+	padding: 0.5em;
+}
+
+.contact {
+	display: flex;
+	gap: 0.6em;
+	margin-top: 0.2em;
+	margin-bottom: 0.8em;
+	a {
+		font-family: monospace;
+		text-decoration: none;
+	}
+	a span {
+		font-family: "Roboto", sans-serif;
+	}
+	a:hover span {
+		font-weight: 700;
+	}
+}
+
+aside {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 3em;
+	h1 {
+		font-size: 3rem;
+		margin-bottom: 0;
+	}
+	img {
+		margin-top: 1.6em;
+		width: 100%;
+		border-radius: 10%;
+	}
+}
+
+.university {
+	span {
+		float: right;
+	}
+	p {
+		margin-top: -0.1em;
+	}
+}
+
+main > div > p:nth-child(2) {
+	margin-top: 0;
+}
+
+main h1 {
+	font-size: 1.7em;
+	margin-bottom: 0.2em;
+	margin-top: 0.8em;
+	/*border-bottom: solid 1px black;*/
+}
+main h1:nth-child(1) {
+	margin-top: 0;
+}
+
+h3 a {
+	text-decoration: none;
+}
+
+.paper {
+	h3 {
+		margin-bottom: 0.4em;
+		margin-top: 0;
+	}
+	p {
+		margin-top: 0.2em;
+		margin-bottom: 0;
+	}
+}
+
+
+footer {
+	display: flex;
+	justify-content: center;
+	img {
+		width: 50%;
+	}
+}
